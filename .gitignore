@@ -1,0 +1,35 @@
+# Local course source files: preserve locally; review before any upload.
+/项目原始材料/
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+
+# Generated, bulky or potentially personal materials
+/data/derived/
+/results/experiments/
+/report/drafts/
+/report/releases/
+/submission/
+/archive/
+/tmp/
+
+# Office and OS temporary files
+~$*
+Thumbs.db
+.DS_Store
