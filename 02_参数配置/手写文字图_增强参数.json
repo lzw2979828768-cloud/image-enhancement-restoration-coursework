@@ -29,7 +29,7 @@
       772
     ]
   },
-  "lowpass_sigma": 0.6,
+  "lowpass_sigma": 0.8,
   "lowpass_radius": 1,
   "clahe_clip_limit": 2.0,
   "clahe_tile_grid": [
