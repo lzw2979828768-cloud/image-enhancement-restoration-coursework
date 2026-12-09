@@ -1,5 +1,8 @@
 # Local course source files: preserve locally; review before any upload.
 /项目原始材料/
+/04_当前结果/*
+!/04_当前结果/README.md
+/待删除_旧文件/
 
 # Python environments and caches
 __pycache__/
@@ -19,15 +22,6 @@ venv/
 *.key
 .vscode/
 .idea/
-
-# Generated, bulky or potentially personal materials
-/data/derived/
-/results/experiments/
-/report/drafts/
-/report/releases/
-/submission/
-/archive/
-/tmp/
 
 # Office and OS temporary files
 ~$*
