@@ -1,0 +1,14 @@
+{
+  "input": "项目原始材料/1-2.tif",
+  "sample_stride": 6,
+  "patch_size": 3,
+  "patch_max_span": 12,
+  "block_size": 64,
+  "folds": 5,
+  "profile_half_width": 4,
+  "profile_spacing": 12,
+  "intermediate_ratio": [0.1, 0.9],
+  "minimum_informative_profiles": 30,
+  "simplicity_tolerance_mae": 0.02,
+  "models": ["constant", "plane", "quadratic", "gaussian", "offset_gaussian_radial", "offset_gaussian_elliptic"]
+}
