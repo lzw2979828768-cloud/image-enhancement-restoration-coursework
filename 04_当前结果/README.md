@@ -1,8 +1,9 @@
 # 当前结果：看这里即可
 
-- [手写文字图英文报告（Word）](<DIP Project Report_English.docx>) · [PDF](<DIP Project Report_English.pdf>)：1-2.tif 的方法、模型诊断、处理结果与性能分析；图 9 上排为灰度，下排为各方案的全图阈值分割结果。
-- [手写文字图中文报告审阅稿（Word）](<DIP Project Report_中文版审阅稿.docx>) · [PDF](<DIP Project Report_中文版审阅稿.pdf>)：第 3.1 节比较暗角的除法与减法校正，第 3.2 节展示所选流程的中间产物，第 3.3 节给出同坐标对照及两次 Otsu 的判定差异。
+- [手写文字图英文报告（Word）](<DIP Project Report_English.docx>) · [PDF](<DIP Project Report_English.pdf>)：1-2.tif 的模型诊断、σ=0.55 增强流程及第二次 Otsu 的二值结果。
+- [手写文字图中文报告审阅稿（Word）](<DIP Project Report_中文版审阅稿.docx>) · [PDF](<DIP Project Report_中文版审阅稿.pdf>)：展示原图、校正、增强灰度和黑白图，以及低通、闭运算与对比度处理的同坐标对照。
 - [手写文字图_当前结果.png](手写文字图_当前结果.png)：当前流程的原尺寸结果。
+- [拉伸后的增强灰度图](完整运行记录/所选流程/stretch_candidate.png)：当前二值化的输入。
 - [手写文字图_增强过程_含图.ipynb](手写文字图_增强过程_含图.ipynb)：已经运行、可以直接看图的完整过程；修改代码请回到 `01_实验代码/`。
 - [原图与最终结果对比](完整运行记录/images/14_final.png)。
 - [闭运算结构元素对比](完整运行记录/images/11_closing_kernels_full.png)。
